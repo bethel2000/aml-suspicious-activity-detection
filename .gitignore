@@ -1,0 +1,19 @@
+# Data files (too large for GitHub — download from Kaggle)
+data/*.csv
+*.csv
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Virtual environment
+venv/
+.env/
